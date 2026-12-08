@@ -10,3 +10,7 @@
     <img src="https://alyxruntime.github.io/images/alyx-badge.svg" alt="Open in Alyx">
   </a>
 <div>
+
+<h2>Example</h2>
+<p>I searched for a picture of Justin Bieber and got this</p>
+<img src="image/example.png">
