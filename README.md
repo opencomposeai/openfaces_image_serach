@@ -13,4 +13,4 @@
 
 <h2>Example</h2>
 <p>I searched for a picture of Justin Bieber and got this</p>
-<img src="image/example.png">
+<img src="images/example.png">
