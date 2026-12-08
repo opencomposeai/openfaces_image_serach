@@ -9,7 +9,7 @@
   <a href="https://alyxruntime.github.io/?githubLink=https://github.com/opencomposeai/openfaces_image_serach/blob/main/openfaces_image_search.ipynb">
     <img src="https://alyxruntime.github.io/images/alyx-badge.svg" alt="Open in Alyx">
   </a>
-<div>
+</div>
 
 <h2>Example</h2>
 <p>I searched for a picture of Justin Bieber and got this</p>
